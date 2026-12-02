@@ -45,11 +45,3 @@ O compartilhamento com contato de confiança, autenticação, persistência de c
 O service worker armazena somente o shell estático da aplicação e os assets de interface. Requisições `/api/`, uploads e resultados não são armazenados pelo service worker. A análise exige internet. A instalação é opcional.
 
 Para testar a instalação e o service worker, use `npm run build` e `npm run preview` em localhost ou publique em HTTPS.
-
-## Validação documental
-
-```bash
-python scripts/validar_entrega.py
-```
-
-Esse script valida apenas a estrutura documental; não testa a aplicação nem a qualidade de qualquer análise de IA.
